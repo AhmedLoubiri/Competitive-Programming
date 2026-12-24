@@ -6,3 +6,4 @@
 # Ignore all text files
 *.txt
 *.cph
+.env
