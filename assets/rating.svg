@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 356" width="830" height="356" role="img" aria-label="Codeforces rating after each rated round: 364, 598, 755, 850, 941, 938, 1021" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
+<style>.cursor{animation:blink 1.2s steps(1) infinite}@keyframes blink{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
+<rect x=".5" y=".5" width="829" height="355" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 38V11A10 10 0 0 1 11 1H819A10 10 0 0 1 829 11V38Z" fill="#161b22"/>
+<path d="M1 38.5H829" stroke="#30363d"/>
+<circle cx="24" cy="19" r="6" fill="#ff5f57"/><circle cx="44" cy="19" r="6" fill="#febc2e"/><circle cx="64" cy="19" r="6" fill="#28c840"/>
+<text x="415" y="24" fill="#8b949e" font-size="13" text-anchor="middle" font-weight="400">codeforces rating</text>
+<text x="28" y="74" fill="#e6edf3" font-size="16" text-anchor="start" font-weight="400"><tspan fill="#3fb950" font-weight="700">$</tspan> ./rating --history</text>
+<text x="28" y="98" fill="#8b949e" font-size="13" text-anchor="start" font-weight="400">One point per rated round, evenly spaced.</text>
+<path d="M76 300.0H802" stroke="#30363d"/>
+<text x="66" y="304" fill="#8b949e" font-size="13" text-anchor="end" font-weight="400">200</text>
+<path d="M76 265.2H802" stroke="#30363d"/>
+<text x="66" y="269.2" fill="#8b949e" font-size="13" text-anchor="end" font-weight="400">400</text>
+<path d="M76 230.4H802" stroke="#30363d"/>
+<text x="66" y="234.4" fill="#8b949e" font-size="13" text-anchor="end" font-weight="400">600</text>
+<path d="M76 195.6H802" stroke="#30363d"/>
+<text x="66" y="199.6" fill="#8b949e" font-size="13" text-anchor="end" font-weight="400">800</text>
+<path d="M76 160.8H802" stroke="#30363d"/>
+<text x="66" y="164.8" fill="#8b949e" font-size="13" text-anchor="end" font-weight="400">1000</text>
+<path d="M76 126.0H802" stroke="#30363d"/>
+<text x="66" y="130" fill="#8b949e" font-size="13" text-anchor="end" font-weight="400">1200</text>
+<polyline points="110.0,271.5 222.0,230.7 334.0,203.4 446.0,186.9 558.0,171.1 670.0,171.6 782.0,157.1" fill="none" stroke="#e3b341" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="110.0" cy="271.5" r="5" fill="#e3b341" stroke="#0d1117" stroke-width="2"/>
+<text stroke="#0d1117" stroke-width="5" paint-order="stroke" x="110" y="258.464" fill="#e6edf3" font-size="14" text-anchor="middle" font-weight="700">364</text>
+<text x="110" y="323" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Dec 2024</text>
+<text x="110" y="340" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Div. 3</text>
+<circle cx="222.0" cy="230.7" r="5" fill="#e3b341" stroke="#0d1117" stroke-width="2"/>
+<text stroke="#0d1117" stroke-width="5" paint-order="stroke" x="222" y="217.748" fill="#e6edf3" font-size="14" text-anchor="middle" font-weight="700">598</text>
+<text x="222" y="323" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Feb 2025</text>
+<text x="222" y="340" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Div. 4</text>
+<circle cx="334.0" cy="203.4" r="5" fill="#e3b341" stroke="#0d1117" stroke-width="2"/>
+<text stroke="#0d1117" stroke-width="5" paint-order="stroke" x="334" y="190.43" fill="#e6edf3" font-size="14" text-anchor="middle" font-weight="700">755</text>
+<text x="334" y="323" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Apr 2026</text>
+<text x="334" y="340" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Div. 4</text>
+<circle cx="446.0" cy="186.9" r="5" fill="#e3b341" stroke="#0d1117" stroke-width="2"/>
+<text stroke="#0d1117" stroke-width="5" paint-order="stroke" x="446" y="173.9" fill="#e6edf3" font-size="14" text-anchor="middle" font-weight="700">850</text>
+<text x="446" y="323" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Apr 2026</text>
+<text x="446" y="340" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Div. 2</text>
+<circle cx="558.0" cy="171.1" r="5" fill="#e3b341" stroke="#0d1117" stroke-width="2"/>
+<text stroke="#0d1117" stroke-width="5" paint-order="stroke" x="558" y="158.066" fill="#e6edf3" font-size="14" text-anchor="middle" font-weight="700">941</text>
+<text x="558" y="323" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Apr 2026</text>
+<text x="558" y="340" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Div. 3</text>
+<circle cx="670.0" cy="171.6" r="5" fill="#e3b341" stroke="#0d1117" stroke-width="2"/>
+<text stroke="#0d1117" stroke-width="5" paint-order="stroke" x="670" y="158.588" fill="#e6edf3" font-size="14" text-anchor="middle" font-weight="700">938</text>
+<text x="670" y="323" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Oct 2026</text>
+<text x="670" y="340" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Div. 3</text>
+<circle cx="782.0" cy="157.1" r="5" fill="#e3b341" stroke="#0d1117" stroke-width="2"/>
+<text stroke="#0d1117" stroke-width="5" paint-order="stroke" x="782" y="144.146" fill="#e6edf3" font-size="14" text-anchor="middle" font-weight="700">1021</text>
+<text x="782" y="323" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Dec 2026</text>
+<text x="782" y="340" fill="#8b949e" font-size="12" text-anchor="middle" font-weight="400">Div. 3</text>
+</svg>
