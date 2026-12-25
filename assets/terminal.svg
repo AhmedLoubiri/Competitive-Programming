@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 528" width="830" height="528" role="img" aria-label="Terminal: Ahmed Loubiri, competitive programming in C++20. 145 problems with a solution, 112 accepted on Codeforces, rating 364 to 1021." font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 528" width="830" height="528" role="img" aria-label="Terminal: Ahmed Loubiri, competitive programming in C++20. 145 problems with a solution, 112 accepted on Codeforces, rating 364 to 1151." font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
 <style>.cursor{animation:blink 1.2s steps(1) infinite}@keyframes blink{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
 <rect x=".5" y=".5" width="829" height="527" rx="10" fill="#0d1117" stroke="#30363d"/>
 <path d="M1 38V11A10 10 0 0 1 11 1H819A10 10 0 0 1 829 11V38Z" fill="#161b22"/>
@@ -13,7 +13,7 @@
 <text x="28" y="279" fill="#8b949e" font-size="14" text-anchor="start" font-weight="400">problems with a solution</text>
 <text x="292" y="254" fill="#3fb950" font-size="36" text-anchor="start" font-weight="700">112</text>
 <text x="292" y="279" fill="#8b949e" font-size="14" text-anchor="start" font-weight="400">accepted on Codeforces</text>
-<text x="540" y="254" fill="#e3b341" font-size="36" text-anchor="start" font-weight="700">364 → 1021</text>
+<text x="540" y="254" fill="#e3b341" font-size="36" text-anchor="start" font-weight="700">364 → 1151</text>
 <text x="540" y="279" fill="#8b949e" font-size="14" text-anchor="start" font-weight="400">Codeforces rating</text>
 <text x="28" y="330" fill="#e6edf3" font-size="16" text-anchor="start" font-weight="400"><tspan fill="#3fb950" font-weight="700">$</tspan> ./difficulty --codeforces</text>
 <text x="28" y="373" fill="#8b949e" font-size="14" text-anchor="start" font-weight="400">800</text>

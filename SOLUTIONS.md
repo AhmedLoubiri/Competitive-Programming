@@ -131,10 +131,10 @@ Codeforces ratings and tags are the official ones. Tags describe the problem, no
 | [2304C · Minimum Difference](https://codeforces.com/contest/2304/problem/C) | – | constructive algorithms, math | [code](codeforces/2304/C.cpp) |
 | [2304D · Ooowl](https://codeforces.com/contest/2304/problem/D) | – | dp, greedy, strings | [code](codeforces/2304/D.cpp) |
 | [2305A · Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | – | brute force, implementation | [code](codeforces/2305/A.cpp) |
-| [2305B · Stable Wall](https://codeforces.com/contest/2305/problem/B) | – | greedy, implementation, sortings | [code](codeforces/2305/B.cpp) |
-| [2305C · Who Clapped?](https://codeforces.com/contest/2305/problem/C) | – | greedy, implementation, math | [code](codeforces/2305/C.cpp) |
-| [2305E · No Trace](https://codeforces.com/contest/2305/problem/E) | – | combinatorics, data structures, sortings | [code](codeforces/2305/E.cpp) |
-| [2305F · Tour Guides](https://codeforces.com/contest/2305/problem/F) | – | data structures, dp, greedy | [code](codeforces/2305/F.cpp) |
+| [2305B · Stable Wall](https://codeforces.com/contest/2305/problem/B) | – | bitmasks, brute force, greedy, implementation, sortings | [code](codeforces/2305/B.cpp) |
+| [2305C · Who Clapped?](https://codeforces.com/contest/2305/problem/C) | – | constructive algorithms, greedy, implementation, math | [code](codeforces/2305/C.cpp) |
+| [2305E · No Trace](https://codeforces.com/contest/2305/problem/E) | – | combinatorics, data structures, greedy, hashing, math, sortings | [code](codeforces/2305/E.cpp) |
+| [2305F · Tour Guides](https://codeforces.com/contest/2305/problem/F) | – | data structures, dp, greedy, two pointers | [code](codeforces/2305/F.cpp) |
 
 ## LeetCode (17)
 
